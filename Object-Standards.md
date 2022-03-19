@@ -1,5 +1,7 @@
 Objects must conform to specific standards to promote interoperability and ease of use.
 
+# This document is under construction and the information is not final
+
 ## Object identifier
 
 The object's identifier must represent its hierarchy in the folder structure, separated by periods. Object identifiers begin with `nedesigns`, followed by the object type, such as `small_scenery`, followed by a subtype, such as `base_block`, and finally the object's name, which begins with its material and ends with its shape, such as `brick_round`.
