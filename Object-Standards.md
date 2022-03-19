@@ -1,10 +1,45 @@
 Objects must conform to specific standards to promote interoperability and ease of use.
 
-## Object name
+## Object identifier
 
-The object's name must represent its hierarchy in the folder structure, separated by periods. Object identifiers begin with `nedesigns`, followed by the object type, such as `small_scenery`, followed by a subtype, such as `base_block`, and finally the object's name, which begins with its material and ends with its shape, such as `brickround`, which describes a quarter-tile quarter-circle brick base block.
+The object's identifier must represent its hierarchy in the folder structure, separated by periods. Object identifiers begin with `nedesigns`, followed by the object type, such as `small_scenery`, followed by a subtype, such as `base_block`, and finally the object's name, which begins with its material and ends with its shape, such as `brick_round`.
 
-The following are standards for names of various shapes:
+The following are subtypes of small scenery:
+- roof
+- base_block
+- stair
+- catwalk
+- floor
+- trim
+- support
+
+The following are names of materials:
+- brick
+- stucco
+- adobe
+- concrete
+- marble
+- wood
+- wooden
+- glass
+- steel
+- stone
+- graveyard
+- urban
+
+The following are names of base block shapes:
+
+- square: the base block footprint fills the entire full or quarter tile
+- round: the object footprint is a quarter-circle with a radius of full or quarter tile
+- triangle: the object footprint is a right triangle of full or quarter tile
+- circle: the object footprint is a complete circle
+
+The following are names of trim shapes:
+- side: the object footprint is along one side of the full or quarter tile
+- diagonal: the object footprint is along the diagonal of the full or quarter tile
+- corner: the object footprint is biased to an inside or outside corner
+
+The following are modifiers that append the shape:
 
 More to follow soon!
 
